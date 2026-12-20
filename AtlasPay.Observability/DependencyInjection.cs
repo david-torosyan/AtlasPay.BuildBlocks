@@ -13,6 +13,7 @@ public static class DependencyInjection
         services.AddMetrics();
 
         services.TryAddSingleton<CommandMetrics>();
+        services.TryAddSingleton<Metrics.WorkerMetrics>();
         services.TryAddSingleton<CommandMetricsBehavior>();
 
         return services;

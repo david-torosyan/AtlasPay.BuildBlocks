@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="AtlasPay.Contracts/AtlasPay.Contracts.csproj" />
+  <Project Path="AtlasPay.Observability.Tests/AtlasPay.Observability.Tests.csproj" />
   <Project Path="AtlasPay.Observability/AtlasPay.Observability.csproj" Id="9717c56f-7d36-4ce2-9696-83bdfc4ae925" />
   <Project Path="AtlasPay.Security/AtlasPay.Security.csproj" />
 </Solution>
