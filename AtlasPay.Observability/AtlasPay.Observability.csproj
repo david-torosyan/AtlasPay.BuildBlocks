@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 
 		<PackageId>AtlasPay.Observability</PackageId>
-		<Version>1.2.0</Version>
+		<Version>1.2.1</Version>
 		<Authors>AtlasPay</Authors>
 		<Description>Shared observability components for AtlasPay microservices.</Description>
 		<PackageTags>atlaspay;observability;metrics;dotnet</PackageTags>
