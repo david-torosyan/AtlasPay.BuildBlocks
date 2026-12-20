@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 
 		<PackageId>AtlasPay.Observability</PackageId>
-		<Version>1.1.0</Version>
+		<Version>1.2.0</Version>
 		<Authors>AtlasPay</Authors>
 		<Description>Shared observability components for AtlasPay microservices.</Description>
 		<PackageTags>atlaspay;observability;metrics;dotnet</PackageTags>
@@ -26,8 +26,8 @@
             Version="10.0.0" />
 
 		<PackageReference
-            Include="Microsoft.Extensions.Logging.Abstractions"
-            Version="10.0.0" />
+            Include="Microsoft.Extensions.Logging.Console"
+            Version="10.0.11" />
 	</ItemGroup>
 
 </Project>
